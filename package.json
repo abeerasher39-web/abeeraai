@@ -1,0 +1,57 @@
+{
+  "name": "abeera-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local-first AI assistant platform powered by Ollama",
+  "main": "desktop/main.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:desktop": "electron .",
+    "build": "npm test && electron-builder --dir",
+    "dist:win": "npm test && electron-builder --win nsis",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "build": {
+    "appId": "com.abeera.ai",
+    "productName": "Abeera AI",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "desktop/**/*",
+      "config/plans.json",
+      "lib/**/*",
+      "public/**/*",
+      "server.js",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0"
+  }
+}

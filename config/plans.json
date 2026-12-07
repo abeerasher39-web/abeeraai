@@ -1,0 +1,63 @@
+{
+  "currency": "USD",
+  "yearlyDiscountPercent": 20,
+  "plans": [
+    {
+      "id": "free",
+      "name": "Free",
+      "monthlyPrice": 0,
+      "yearlyPrice": 0,
+      "recommended": false,
+      "features": [
+        "Basic AI chatting",
+        "Limited image generation",
+        "Basic file uploads",
+        "Chat history"
+      ],
+      "limits": {
+        "messagesPerDay": 20,
+        "imagesPerMonth": 3,
+        "maxUploadMB": 10
+      }
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "monthlyPrice": 12,
+      "yearlyPrice": 115,
+      "recommended": true,
+      "features": [
+        "Advanced AI model access",
+        "More AI messages",
+        "More image generation",
+        "Larger file uploads",
+        "Faster responses",
+        "Advanced AI tools"
+      ],
+      "limits": {
+        "messagesPerDay": 500,
+        "imagesPerMonth": 300,
+        "maxUploadMB": 100
+      }
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "monthlyPrice": 25,
+      "yearlyPrice": 240,
+      "recommended": false,
+      "features": [
+        "Access to advanced AI features",
+        "Higher usage limits",
+        "Advanced image generation",
+        "Priority processing",
+        "All available AI tools"
+      ],
+      "limits": {
+        "messagesPerDay": 2000,
+        "imagesPerMonth": 1500,
+        "maxUploadMB": 500
+      }
+    }
+  ]
+}

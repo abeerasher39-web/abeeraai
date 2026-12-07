@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f7fb">
+    <meta name="description" content="Abeera AI — your thoughtful, local-first AI assistant.">
+    <title>Abeera AI — Your thoughtful AI companion</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand-row">
+          <a class="brand" href="#" data-page="chat" aria-label="Abeera AI home">
+            <span class="brand-mark">a<span class="brand-spark">✳</span></span>
+            <span class="brand-name">abeera<span>ai</span></span>
+          </a>
+          <button class="icon-button sidebar-collapse" id="sidebar-toggle" aria-label="Collapse sidebar" title="Collapse sidebar">☰</button>
+        </div>
+        <button class="new-chat-button" data-action="new-chat"><span>＋</span> New chat <kbd>⌘ K</kbd></button>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <button class="nav-item active" data-page="chat"><span class="nav-icon">◈</span> Chat</button>
+          <button class="nav-item" data-page="search"><span class="nav-icon">⌕</span> Search chats</button>
+          <button class="nav-item" data-page="images"><span class="nav-icon">▧</span> Images</button>
+          <button class="nav-item" data-page="tasks"><span class="nav-icon">◷</span> Scheduled tasks</button>
+          <button class="nav-item" data-page="library"><span class="nav-icon">▤</span> Library</button>
+          <div class="nav-divider"></div>
+          <button class="nav-item" data-page="plugins"><span class="nav-icon">⧉</span> Plugins <span class="nav-count" id="plugin-count">0</span></button>
+          <button class="nav-item" data-page="explore"><span class="nav-icon">✳</span> Explore</button>
+          <button class="nav-item" data-page="projects"><span class="nav-icon">▱</span> Projects</button>
+        </nav>
+        <div class="sidebar-section-heading"><span>Recent</span><button class="text-button" data-action="clear-search" aria-label="Refresh chats">↻</button></div>
+        <div class="chat-list" id="chat-list"></div>
+        <div class="sidebar-bottom">
+          <div class="model-status" id="model-status"><span class="status-dot"></span><span>Checking local model…</span></div>
+          <button class="upgrade-sidebar-button" data-page="upgrade">
+            <span class="upgrade-sidebar-icon">✦</span>
+            <span class="upgrade-sidebar-copy"><strong>Upgrade</strong><small>Explore Abeera plans</small></span>
+            <span class="upgrade-sidebar-arrow">↗</span>
+          </button>
+          <button class="nav-item settings-link" data-page="settings"><span class="nav-icon">⚙</span> Settings</button>
+          <div class="profile-row"><span class="avatar">A</span><span class="profile-copy"><strong>Abeera AI</strong><small>Personal workspace</small></span><button class="icon-button" data-page="settings" aria-label="Open settings">···</button></div>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <button class="icon-button mobile-menu" id="mobile-menu" aria-label="Open navigation">☰</button>
+          <div class="breadcrumbs"><span id="top-section">Workspace</span><span class="crumb-separator">/</span><strong id="top-title">New chat</strong></div>
+          <div class="topbar-actions"><span class="local-badge"><span></span> Private &amp; local</span><button class="icon-button theme-toggle" id="theme-toggle" aria-label="Switch color theme" title="Switch color theme">☾</button></div>
+        </header>
+        <div id="view-root" class="view-root"></div>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="modal-root"></div>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
